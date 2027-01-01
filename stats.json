@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "players": [
     {
       "steamId": 76561197997854891,
@@ -10,7 +10,7 @@
       "medianRank": 1,
       "medianRankLast30": 1,
       "bestRankLast30": 1,
-      "bestRankLast30Date": "2026-12-01"
+      "bestRankLast30Date": "2026-12-02"
     },
     {
       "steamId": 76561197975901073,
@@ -26,7 +26,7 @@
     {
       "steamId": 76561198039769756,
       "name": "kwerboom",
-      "appearances": 2232,
+      "appearances": 2233,
       "bestRank": 2,
       "bestRankDate": "2022-02-13",
       "medianRank": 23,
@@ -37,7 +37,7 @@
     {
       "steamId": 76561198041958163,
       "name": "SickJ",
-      "appearances": 2177,
+      "appearances": 2178,
       "bestRank": 2,
       "bestRankDate": "2023-07-10",
       "medianRank": 14,
@@ -48,13 +48,13 @@
     {
       "steamId": 76561198047548059,
       "name": "zazaza",
-      "appearances": 2118,
+      "appearances": 2119,
       "bestRank": 1,
       "bestRankDate": "2019-05-26",
       "medianRank": 6,
       "medianRankLast30": 5,
-      "bestRankLast30": 2,
-      "bestRankLast30Date": "2026-12-19"
+      "bestRankLast30": 1,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198407480033,
@@ -81,7 +81,7 @@
     {
       "steamId": 76561198838007597,
       "name": "Seven-Two",
-      "appearances": 1577,
+      "appearances": 1578,
       "bestRank": 1,
       "bestRankDate": "2022-07-22",
       "medianRank": 2,
@@ -92,13 +92,13 @@
     {
       "steamId": 76561197972912428,
       "name": "Darnn",
-      "appearances": 1542,
+      "appearances": 1543,
       "bestRank": 2,
       "bestRankDate": "2019-03-19",
       "medianRank": 13,
       "medianRankLast30": 8,
-      "bestRankLast30": 6,
-      "bestRankLast30Date": "2026-12-16"
+      "bestRankLast30": 5,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198028332942,
@@ -125,29 +125,29 @@
     {
       "steamId": 76561198011171307,
       "name": "nailholes",
-      "appearances": 1178,
+      "appearances": 1179,
       "bestRank": 5,
       "bestRankDate": "2026-10-24",
       "medianRank": 42,
-      "medianRankLast30": 27,
+      "medianRankLast30": 26,
       "bestRankLast30": 18,
       "bestRankLast30Date": "2026-12-25"
     },
     {
       "steamId": 76561197985562160,
       "name": "Rond",
-      "appearances": 1123,
+      "appearances": 1124,
       "bestRank": 1,
       "bestRankDate": "2020-07-11",
       "medianRank": 7,
       "medianRankLast30": 6,
-      "bestRankLast30": 3,
-      "bestRankLast30Date": "2026-12-16"
+      "bestRankLast30": 2,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198043082070,
       "name": "qcheshire",
-      "appearances": 1107,
+      "appearances": 1108,
       "bestRank": 4,
       "bestRankDate": "2023-10-16",
       "medianRank": 21,
@@ -158,18 +158,18 @@
     {
       "steamId": 76561198128429897,
       "name": "PhilyG123",
-      "appearances": 1099,
+      "appearances": 1100,
       "bestRank": 3,
       "bestRankDate": "2020-10-27",
       "medianRank": 23,
       "medianRankLast30": 19,
-      "bestRankLast30": 9,
-      "bestRankLast30Date": "2026-12-11"
+      "bestRankLast30": 6,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198027906112,
       "name": "razdolbajster",
-      "appearances": 1098,
+      "appearances": 1099,
       "bestRank": 1,
       "bestRankDate": "2023-03-18",
       "medianRank": 5,
@@ -180,7 +180,7 @@
     {
       "steamId": 76561197980167248,
       "name": "Stranger Dan",
-      "appearances": 1090,
+      "appearances": 1091,
       "bestRank": 2,
       "bestRankDate": "2020-11-23",
       "medianRank": 26,
@@ -235,7 +235,7 @@
     {
       "steamId": 76561198085116197,
       "name": "mrioi200",
-      "appearances": 937,
+      "appearances": 938,
       "bestRank": 4,
       "bestRankDate": "2026-10-28",
       "medianRank": 34,
@@ -250,14 +250,14 @@
       "bestRank": 1,
       "bestRankDate": "2024-12-03",
       "medianRank": 21,
-      "medianRankLast30": 12,
+      "medianRankLast30": 11,
       "bestRankLast30": 3,
       "bestRankLast30Date": "2026-12-18"
     },
     {
       "steamId": 76561198044544181,
       "name": "tedster",
-      "appearances": 912,
+      "appearances": 913,
       "bestRank": 3,
       "bestRankDate": "2026-05-23",
       "medianRank": 22,
@@ -343,6 +343,17 @@
       "bestRankLast30Date": "2026-12-25"
     },
     {
+      "steamId": 76561197967872252,
+      "name": "K\u00E3Pow!",
+      "appearances": 713,
+      "bestRank": 3,
+      "bestRankDate": "2026-11-07",
+      "medianRank": 30,
+      "medianRankLast30": 25,
+      "bestRankLast30": 12,
+      "bestRankLast30Date": "2026-12-03"
+    },
+    {
       "steamId": 76561198059522075,
       "name": "DrHansZarkov",
       "appearances": 713,
@@ -352,17 +363,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561197967872252,
-      "name": "K\u00E3Pow!",
-      "appearances": 712,
-      "bestRank": 3,
-      "bestRankDate": "2026-11-07",
-      "medianRank": 30,
-      "medianRankLast30": 25,
-      "bestRankLast30": 12,
-      "bestRankLast30Date": "2026-12-03"
     },
     {
       "steamId": 76561198013284910,
@@ -510,7 +510,7 @@
     {
       "steamId": 76561199445061518,
       "name": "heat-signature",
-      "appearances": 518,
+      "appearances": 519,
       "bestRank": 1,
       "bestRankDate": "2023-08-05",
       "medianRank": 6,
@@ -536,9 +536,9 @@
       "bestRank": 1,
       "bestRankDate": "2020-08-12",
       "medianRank": 17,
-      "medianRankLast30": 17,
-      "bestRankLast30": 7,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": 18,
+      "bestRankLast30": 8,
+      "bestRankLast30Date": "2026-12-15"
     },
     {
       "steamId": 76561198065169671,
@@ -565,11 +565,11 @@
     {
       "steamId": 76561197996092058,
       "name": "Piepieonline",
-      "appearances": 471,
+      "appearances": 472,
       "bestRank": 4,
       "bestRankDate": "2025-03-17",
       "medianRank": 23,
-      "medianRankLast30": 18,
+      "medianRankLast30": 16,
       "bestRankLast30": 8,
       "bestRankLast30Date": "2026-12-11"
     },
@@ -598,7 +598,7 @@
     {
       "steamId": 76561197992442212,
       "name": "[d20] Pibald",
-      "appearances": 457,
+      "appearances": 458,
       "bestRank": 12,
       "bestRankDate": "2026-01-29",
       "medianRank": 49,
@@ -851,13 +851,13 @@
     {
       "steamId": 76561197972175605,
       "name": "richard.burns",
-      "appearances": 355,
+      "appearances": 356,
       "bestRank": 2,
       "bestRankDate": "2026-07-27",
       "medianRank": 15,
-      "medianRankLast30": 13,
-      "bestRankLast30": 6,
-      "bestRankLast30Date": "2026-12-16"
+      "medianRankLast30": 12,
+      "bestRankLast30": 4,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198007575585,
@@ -910,9 +910,9 @@
       "bestRank": 10,
       "bestRankDate": "2025-12-16",
       "medianRank": 38,
-      "medianRankLast30": 29,
-      "bestRankLast30": 29,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198067148098,
@@ -1234,6 +1234,17 @@
       "bestRankLast30Date": "2026-12-27"
     },
     {
+      "steamId": 76561198195156214,
+      "name": "Zolvharan",
+      "appearances": 216,
+      "bestRank": 1,
+      "bestRankDate": "2026-07-18",
+      "medianRank": 9,
+      "medianRankLast30": 8,
+      "bestRankLast30": 2,
+      "bestRankLast30Date": "2026-12-16"
+    },
+    {
       "steamId": 76561198171822981,
       "name": "dextah241",
       "appearances": 216,
@@ -1243,17 +1254,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198195156214,
-      "name": "Zolvharan",
-      "appearances": 215,
-      "bestRank": 1,
-      "bestRankDate": "2026-07-18",
-      "medianRank": 9,
-      "medianRankLast30": 8,
-      "bestRankLast30": 2,
-      "bestRankLast30Date": "2026-12-16"
     },
     {
       "steamId": 76561197992261598,
@@ -1476,6 +1476,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198130638256,
+      "name": "adrian789",
+      "appearances": 174,
+      "bestRank": 10,
+      "bestRankDate": "2026-01-12",
+      "medianRank": 39,
+      "medianRankLast30": 35,
+      "bestRankLast30": 20,
+      "bestRankLast30Date": "2026-12-07"
+    },
+    {
       "steamId": 76561198012457250,
       "name": "CocoDaPuf",
       "appearances": 173,
@@ -1485,17 +1496,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198130638256,
-      "name": "adrian789",
-      "appearances": 173,
-      "bestRank": 10,
-      "bestRankDate": "2026-01-12",
-      "medianRank": 39,
-      "medianRankLast30": 35,
-      "bestRankLast30": 20,
-      "bestRankLast30Date": "2026-12-07"
     },
     {
       "steamId": 76561198284737276,
@@ -1654,13 +1654,13 @@
     {
       "steamId": 76561198035016838,
       "name": "Mikrin",
-      "appearances": 163,
+      "appearances": 164,
       "bestRank": 10,
       "bestRankDate": "2025-06-09",
       "medianRank": 33,
-      "medianRankLast30": 27,
-      "bestRankLast30": 14,
-      "bestRankLast30Date": "2026-12-28"
+      "medianRankLast30": 17,
+      "bestRankLast30": 10,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198005289893,
@@ -2901,9 +2901,9 @@
       "bestRank": 8,
       "bestRankDate": "2019-06-21",
       "medianRank": 53,
-      "medianRankLast30": 39,
-      "bestRankLast30": 39,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198188387765,
@@ -3192,6 +3192,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198098778301,
+      "name": "Garlic Bread",
+      "appearances": 89,
+      "bestRank": 7,
+      "bestRankDate": "2026-12-14",
+      "medianRank": 26,
+      "medianRankLast30": 23,
+      "bestRankLast30": 7,
+      "bestRankLast30Date": "2026-12-14"
+    },
+    {
       "steamId": 76561198114539700,
       "name": "Error 404",
       "appearances": 89,
@@ -3225,17 +3236,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198098778301,
-      "name": "Garlic Bread",
-      "appearances": 88,
-      "bestRank": 7,
-      "bestRankDate": "2026-12-14",
-      "medianRank": 26,
-      "medianRankLast30": 23,
-      "bestRankLast30": 7,
-      "bestRankLast30Date": "2026-12-14"
-    },
-    {
       "steamId": 76561197997807460,
       "name": "MyNameIsNotKiller",
       "appearances": 87,
@@ -3264,7 +3264,7 @@
       "bestRank": 7,
       "bestRankDate": "2026-05-29",
       "medianRank": 35,
-      "medianRankLast30": 25,
+      "medianRankLast30": 58,
       "bestRankLast30": 23,
       "bestRankLast30Date": "2026-12-21"
     },
@@ -5322,8 +5322,8 @@
       "bestRankDate": "2026-02-22",
       "medianRank": 48,
       "medianRankLast30": 41,
-      "bestRankLast30": 21,
-      "bestRankLast30Date": "2026-12-01"
+      "bestRankLast30": 41,
+      "bestRankLast30Date": "2026-12-29"
     },
     {
       "steamId": 76561198143763394,
@@ -6679,15 +6679,26 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198162868753,
+      "name": "frm5993",
+      "appearances": 48,
+      "bestRank": 22,
+      "bestRankDate": "2026-12-07",
+      "medianRank": 64,
+      "medianRankLast30": 35,
+      "bestRankLast30": 22,
+      "bestRankLast30Date": "2026-12-07"
+    },
+    {
       "steamId": 76561198063568901,
       "name": "RaptorBricks",
       "appearances": 48,
       "bestRank": 24,
       "bestRankDate": "2025-01-04",
       "medianRank": 69,
-      "medianRankLast30": 45,
-      "bestRankLast30": 45,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198005258500,
@@ -6831,17 +6842,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198162868753,
-      "name": "frm5993",
-      "appearances": 47,
-      "bestRank": 22,
-      "bestRankDate": "2026-12-07",
-      "medianRank": 64,
-      "medianRankLast30": 29,
-      "bestRankLast30": 22,
-      "bestRankLast30Date": "2026-12-07"
     },
     {
       "steamId": 76561198076591047,
@@ -9308,6 +9308,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198251807968,
+      "name": "yonkers",
+      "appearances": 37,
+      "bestRank": 13,
+      "bestRankDate": "2026-02-06",
+      "medianRank": 34,
+      "medianRankLast30": 29,
+      "bestRankLast30": 20,
+      "bestRankLast30Date": "2026-12-30"
+    },
+    {
       "steamId": 76561199447559972,
       "name": "The_stealthiest_tank",
       "appearances": 37,
@@ -9484,6 +9495,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198055369748,
+      "name": "Secretfolo154",
+      "appearances": 36,
+      "bestRank": 7,
+      "bestRankDate": "2026-11-07",
+      "medianRank": 27,
+      "medianRankLast30": 28,
+      "bestRankLast30": 28,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198142920541,
       "name": "Chipp Insufficient",
       "appearances": 36,
@@ -9570,17 +9592,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198251807968,
-      "name": "yonkers",
-      "appearances": 36,
-      "bestRank": 13,
-      "bestRankDate": "2026-02-06",
-      "medianRank": 34,
-      "medianRankLast30": 32,
-      "bestRankLast30": 20,
-      "bestRankLast30Date": "2026-12-30"
     },
     {
       "steamId": 76561198050555050,
@@ -9831,17 +9842,6 @@
       "bestRank": 7,
       "bestRankDate": "2019-01-05",
       "medianRank": 96,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198055369748,
-      "name": "Secretfolo154",
-      "appearances": 35,
-      "bestRank": 7,
-      "bestRankDate": "2026-11-07",
-      "medianRank": 26,
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
@@ -10210,6 +10210,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198173307917,
+      "name": "GioGio",
+      "appearances": 34,
+      "bestRank": 9,
+      "bestRankDate": "2026-12-25",
+      "medianRank": 42,
+      "medianRankLast30": 28,
+      "bestRankLast30": 9,
+      "bestRankLast30Date": "2026-12-25"
+    },
+    {
       "steamId": 76561198045437375,
       "name": "Vask",
       "appearances": 34,
@@ -10450,17 +10461,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198173307917,
-      "name": "GioGio",
-      "appearances": 33,
-      "bestRank": 9,
-      "bestRankDate": "2026-12-25",
-      "medianRank": 42,
-      "medianRankLast30": 33,
-      "bestRankLast30": 9,
-      "bestRankLast30Date": "2026-12-25"
     },
     {
       "steamId": 76561198121857311,
@@ -11255,6 +11255,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198194777649,
+      "name": "Shotalotapus",
+      "appearances": 31,
+      "bestRank": 12,
+      "bestRankDate": "2024-03-02",
+      "medianRank": 42,
+      "medianRankLast30": 35,
+      "bestRankLast30": 35,
+      "bestRankLast30Date": "2026-12-21"
+    },
+    {
       "steamId": 76561198067809277,
       "name": "Cortana",
       "appearances": 31,
@@ -11792,17 +11803,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198194777649,
-      "name": "Shotalotapus",
-      "appearances": 30,
-      "bestRank": 12,
-      "bestRankDate": "2024-03-02",
-      "medianRank": 47,
-      "medianRankLast30": 35,
-      "bestRankLast30": 35,
-      "bestRankLast30Date": "2026-12-21"
     },
     {
       "steamId": 76561198015457510,
@@ -17822,6 +17822,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198042032698,
+      "name": "Material Defender",
+      "appearances": 23,
+      "bestRank": 19,
+      "bestRankDate": "2025-12-03",
+      "medianRank": 66,
+      "medianRankLast30": 38,
+      "bestRankLast30": 34,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198039311396,
       "name": "Deacon Blues",
       "appearances": 23,
@@ -18977,17 +18988,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198042032698,
-      "name": "Material Defender",
-      "appearances": 22,
-      "bestRank": 19,
-      "bestRankDate": "2025-12-03",
-      "medianRank": 66,
-      "medianRankLast30": 38,
-      "bestRankLast30": 38,
-      "bestRankLast30Date": "2026-12-26"
-    },
-    {
       "steamId": 76561197964615146,
       "name": "jamie",
       "appearances": 22,
@@ -19591,6 +19591,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198422368984,
+      "name": "CMcskii",
+      "appearances": 21,
+      "bestRank": 6,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 36,
+      "medianRankLast30": 6,
+      "bestRankLast30": 6,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198025055692,
@@ -21766,17 +21777,6 @@
       "bestRank": 16,
       "bestRankDate": "2022-01-25",
       "medianRank": 65,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198422368984,
-      "name": "CMcskii",
-      "appearances": 20,
-      "bestRank": 16,
-      "bestRankDate": "2025-10-04",
-      "medianRank": 41,
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
@@ -25522,6 +25522,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561197989613655,
+      "name": "SailoredMonk",
+      "appearances": 18,
+      "bestRank": 15,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 42,
+      "medianRankLast30": 42,
+      "bestRankLast30": 15,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561197990025779,
       "name": "L\u00E4cheln | Smiles",
       "appearances": 18,
@@ -27447,6 +27458,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198236297168,
+      "name": "saintPEST",
+      "appearances": 17,
+      "bestRank": 12,
+      "bestRankDate": "2026-12-26",
+      "medianRank": 32,
+      "medianRankLast30": 31,
+      "bestRankLast30": 12,
+      "bestRankLast30Date": "2026-12-26"
+    },
+    {
       "steamId": 76561198055276487,
       "name": "nray",
       "appearances": 17,
@@ -27962,17 +27984,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561197989613655,
-      "name": "SailoredMonk",
-      "appearances": 17,
-      "bestRank": 17,
-      "bestRankDate": "2026-12-03",
-      "medianRank": 42,
-      "medianRankLast30": 42,
-      "bestRankLast30": 17,
-      "bestRankLast30Date": "2026-12-03"
     },
     {
       "steamId": 76561198177324803,
@@ -30151,17 +30162,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198236297168,
-      "name": "saintPEST",
-      "appearances": 16,
-      "bestRank": 12,
-      "bestRankDate": "2026-12-26",
-      "medianRank": 35,
-      "medianRankLast30": 32,
-      "bestRankLast30": 12,
-      "bestRankLast30Date": "2026-12-26"
     },
     {
       "steamId": 76561198075285534,
@@ -32667,9 +32667,9 @@
       "bestRank": 9,
       "bestRankDate": "2020-11-29",
       "medianRank": 42,
-      "medianRankLast30": 20,
-      "bestRankLast30": 20,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561197994316629,
@@ -33767,7 +33767,7 @@
       "bestRank": 19,
       "bestRankDate": "2026-12-05",
       "medianRank": 36,
-      "medianRankLast30": 30,
+      "medianRankLast30": 21,
       "bestRankLast30": 19,
       "bestRankLast30Date": "2026-12-05"
     },
@@ -36599,6 +36599,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198067024773,
+      "name": "sh4dow",
+      "appearances": 14,
+      "bestRank": 13,
+      "bestRankDate": "2026-12-23",
+      "medianRank": 24,
+      "medianRankLast30": 23,
+      "bestRankLast30": 13,
+      "bestRankLast30Date": "2026-12-23"
+    },
+    {
       "steamId": 76561198169394122,
       "name": "Ahhh, Ma Petite Chou-Fleur",
       "appearances": 14,
@@ -38079,7 +38090,7 @@
       "bestRank": 25,
       "bestRankDate": "2025-02-26",
       "medianRank": 59,
-      "medianRankLast30": 36,
+      "medianRankLast30": 28,
       "bestRankLast30": 28,
       "bestRankLast30Date": "2026-12-08"
     },
@@ -40568,17 +40579,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198067024773,
-      "name": "sh4dow",
-      "appearances": 13,
-      "bestRank": 13,
-      "bestRankDate": "2026-12-23",
-      "medianRank": 24,
-      "medianRankLast30": 24,
-      "bestRankLast30": 13,
-      "bestRankLast30Date": "2026-12-23"
     },
     {
       "steamId": 76561198131286727,
@@ -46576,6 +46576,17 @@
       "bestRankLast30Date": "2026-12-09"
     },
     {
+      "steamId": 76561199231307197,
+      "name": "DreddRoberts",
+      "appearances": 12,
+      "bestRank": 20,
+      "bestRankDate": "2026-12-22",
+      "medianRank": 43,
+      "medianRankLast30": 43,
+      "bestRankLast30": 20,
+      "bestRankLast30Date": "2026-12-22"
+    },
+    {
       "steamId": 76561198145790974,
       "name": "SpacificOcean",
       "appearances": 12,
@@ -47124,6 +47135,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198149728721,
+      "name": "Todd_Sanchez",
+      "appearances": 12,
+      "bestRank": 24,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 98,
+      "medianRankLast30": 54,
+      "bestRankLast30": 24,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198017756884,
@@ -50437,6 +50459,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561199525435598,
+      "name": "lisan al-gaib",
+      "appearances": 11,
+      "bestRank": 10,
+      "bestRankDate": "2026-10-24",
+      "medianRank": 49,
+      "medianRankLast30": 21,
+      "bestRankLast30": 21,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198973174907,
       "name": "cheese man!",
       "appearances": 11,
@@ -52173,17 +52206,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561199231307197,
-      "name": "DreddRoberts",
-      "appearances": 11,
-      "bestRank": 20,
-      "bestRankDate": "2026-12-22",
-      "medianRank": 43,
-      "medianRankLast30": 43,
-      "bestRankLast30": 20,
-      "bestRankLast30Date": "2026-12-22"
     },
     {
       "steamId": 76561197971055156,
@@ -55871,17 +55893,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198149728721,
-      "name": "Todd_Sanchez",
-      "appearances": 11,
-      "bestRank": 54,
-      "bestRankDate": "2026-12-22",
-      "medianRank": 98,
-      "medianRankLast30": 67,
-      "bestRankLast30": 54,
-      "bestRankLast30Date": "2026-12-22"
-    },
-    {
       "steamId": 76561198085574267,
       "name": "Inventos",
       "appearances": 11,
@@ -57010,17 +57021,6 @@
       "bestRank": 10,
       "bestRankDate": "2024-05-16",
       "medianRank": 21,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561199525435598,
-      "name": "lisan al-gaib",
-      "appearances": 10,
-      "bestRank": 10,
-      "bestRankDate": "2026-10-24",
-      "medianRank": 51,
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
@@ -65276,6 +65276,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198196218667,
+      "name": "Man is amused (not!)",
+      "appearances": 9,
+      "bestRank": 11,
+      "bestRankDate": "2026-12-04",
+      "medianRank": 38,
+      "medianRankLast30": 38,
+      "bestRankLast30": 11,
+      "bestRankLast30Date": "2026-12-04"
+    },
+    {
       "steamId": 76561198070599053,
       "name": "Prismatic Siren",
       "appearances": 9,
@@ -71447,6 +71458,17 @@
       "bestRankLast30Date": "2026-12-10"
     },
     {
+      "steamId": 76561198131863634,
+      "name": "Sniffs",
+      "appearances": 9,
+      "bestRank": 42,
+      "bestRankDate": "2020-03-19",
+      "medianRank": 89,
+      "medianRankLast30": 48,
+      "bestRankLast30": 48,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198027310299,
       "name": "MiniApprentice",
       "appearances": 9,
@@ -74654,7 +74676,7 @@
       "bestRank": 10,
       "bestRankDate": "2026-12-02",
       "medianRank": 62,
-      "medianRankLast30": 19,
+      "medianRankLast30": 10,
       "bestRankLast30": 10,
       "bestRankLast30Date": "2026-12-02"
     },
@@ -74822,17 +74844,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198196218667,
-      "name": "Man is amused (not!)",
-      "appearances": 8,
-      "bestRank": 11,
-      "bestRankDate": "2026-12-04",
-      "medianRank": 38,
-      "medianRankLast30": 38,
-      "bestRankLast30": 11,
-      "bestRankLast30Date": "2026-12-04"
     },
     {
       "steamId": 76561198320226857,
@@ -75911,6 +75922,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198156328637,
+      "name": "exponential wizard",
+      "appearances": 8,
+      "bestRank": 18,
+      "bestRankDate": "2019-08-10",
+      "medianRank": 34,
+      "medianRankLast30": 34,
+      "bestRankLast30": 25,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198110377877,
@@ -77811,7 +77833,7 @@
       "bestRank": 23,
       "bestRankDate": "2026-12-03",
       "medianRank": 51,
-      "medianRankLast30": 41,
+      "medianRankLast30": 38,
       "bestRankLast30": 23,
       "bestRankLast30Date": "2026-12-03"
     },
@@ -78573,6 +78595,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198178271738,
+      "name": "Chris",
+      "appearances": 8,
+      "bestRank": 26,
+      "bestRankDate": "2026-12-30",
+      "medianRank": 39,
+      "medianRankLast30": 33,
+      "bestRankLast30": 26,
+      "bestRankLast30Date": "2026-12-30"
     },
     {
       "steamId": 76561198338715060,
@@ -82343,17 +82376,6 @@
       "bestRank": 42,
       "bestRankDate": "2019-08-19",
       "medianRank": 110,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198131863634,
-      "name": "Sniffs",
-      "appearances": 8,
-      "bestRank": 42,
-      "bestRankDate": "2020-03-19",
-      "medianRank": 192,
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
@@ -86671,6 +86693,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198840135168,
+      "name": "mateczek",
+      "appearances": 7,
+      "bestRank": 9,
+      "bestRankDate": "2026-12-26",
+      "medianRank": 32,
+      "medianRankLast30": 32,
+      "bestRankLast30": 9,
+      "bestRankLast30Date": "2026-12-26"
+    },
+    {
       "steamId": 76561198004409756,
       "name": "wongie",
       "appearances": 7,
@@ -87870,6 +87903,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561199336805430,
+      "name": "garados76",
+      "appearances": 7,
+      "bestRank": 15,
+      "bestRankDate": "2026-08-12",
+      "medianRank": 45,
+      "medianRankLast30": 36,
+      "bestRankLast30": 36,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198261357634,
       "name": "zandylad",
       "appearances": 7,
@@ -88497,17 +88541,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198156328637,
-      "name": "exponential wizard",
-      "appearances": 7,
-      "bestRank": 18,
-      "bestRankDate": "2019-08-10",
-      "medianRank": 34,
-      "medianRankLast30": 34,
-      "bestRankLast30": 34,
-      "bestRankLast30Date": "2026-12-30"
-    },
-    {
       "steamId": 76561198091834358,
       "name": "Grynch",
       "appearances": 7,
@@ -88690,9 +88723,9 @@
       "bestRank": 18,
       "bestRankDate": "2024-07-26",
       "medianRank": 72,
-      "medianRankLast30": 43,
-      "bestRankLast30": 43,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198062630389,
@@ -91619,17 +91652,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198178271738,
-      "name": "Chris",
-      "appearances": 7,
-      "bestRank": 26,
-      "bestRankDate": "2026-12-30",
-      "medianRank": 35,
-      "medianRankLast30": 33,
-      "bestRankLast30": 26,
-      "bestRankLast30Date": "2026-12-30"
     },
     {
       "steamId": 76561198293261229,
@@ -102962,17 +102984,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198840135168,
-      "name": "mateczek",
-      "appearances": 6,
-      "bestRank": 9,
-      "bestRankDate": "2026-12-26",
-      "medianRank": 32,
-      "medianRankLast30": 32,
-      "bestRankLast30": 9,
-      "bestRankLast30Date": "2026-12-26"
-    },
-    {
       "steamId": 76561198075201786,
       "name": "Sly Marbo",
       "appearances": 6,
@@ -103870,17 +103881,6 @@
       "bestRank": 15,
       "bestRankDate": "2024-09-20",
       "medianRank": 36,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561199336805430,
-      "name": "garados76",
-      "appearances": 6,
-      "bestRank": 15,
-      "bestRankDate": "2026-08-12",
-      "medianRank": 51,
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
@@ -107215,8 +107215,8 @@
       "bestRankDate": "2026-11-24",
       "medianRank": 34,
       "medianRankLast30": 51,
-      "bestRankLast30": 34,
-      "bestRankLast30Date": "2026-12-01"
+      "bestRankLast30": 51,
+      "bestRankLast30Date": "2026-12-17"
     },
     {
       "steamId": 76561198096009127,
@@ -124819,6 +124819,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561197972452073,
+      "name": "Pathways",
+      "appearances": 5,
+      "bestRank": 19,
+      "bestRankDate": "2026-12-25",
+      "medianRank": 30,
+      "medianRankLast30": 30,
+      "bestRankLast30": 19,
+      "bestRankLast30Date": "2026-12-25"
+    },
+    {
       "steamId": 76561198051014267,
       "name": "dgQilin",
       "appearances": 5,
@@ -125728,8 +125739,8 @@
       "bestRankDate": "2026-11-25",
       "medianRank": 33,
       "medianRankLast30": 33,
-      "bestRankLast30": 32,
-      "bestRankLast30Date": "2026-12-01"
+      "bestRankLast30": 33,
+      "bestRankLast30Date": "2026-12-02"
     },
     {
       "steamId": 76561197971758043,
@@ -152242,17 +152253,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561197972452073,
-      "name": "Pathways",
-      "appearances": 4,
-      "bestRank": 19,
-      "bestRankDate": "2026-12-25",
-      "medianRank": 30,
-      "medianRankLast30": 30,
-      "bestRankLast30": 19,
-      "bestRankLast30Date": "2026-12-25"
-    },
-    {
       "steamId": 76561198123434965,
       "name": "Meep187",
       "appearances": 4,
@@ -156772,6 +156772,17 @@
       "medianRankLast30": 56,
       "bestRankLast30": 56,
       "bestRankLast30Date": "2026-12-24"
+    },
+    {
+      "steamId": 76561199092683200,
+      "name": "LazyZombie213",
+      "appearances": 4,
+      "bestRank": 29,
+      "bestRankDate": "2026-12-27",
+      "medianRank": 51,
+      "medianRankLast30": 31,
+      "bestRankLast30": 29,
+      "bestRankLast30Date": "2026-12-27"
     },
     {
       "steamId": 76561197987259696,
@@ -161786,8 +161797,8 @@
       "bestRankDate": "2026-12-01",
       "medianRank": 62,
       "medianRankLast30": 40,
-      "bestRankLast30": 38,
-      "bestRankLast30Date": "2026-12-01"
+      "bestRankLast30": 40,
+      "bestRankLast30Date": "2026-12-02"
     },
     {
       "steamId": 76561198072683399,
@@ -201632,17 +201643,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561199092683200,
-      "name": "LazyZombie213",
-      "appearances": 3,
-      "bestRank": 29,
-      "bestRankDate": "2026-12-27",
-      "medianRank": 31,
-      "medianRankLast30": 31,
-      "bestRankLast30": 29,
-      "bestRankLast30Date": "2026-12-27"
-    },
-    {
       "steamId": 76561199435538181,
       "name": "T3047",
       "appearances": 3,
@@ -203104,6 +203104,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198020127979,
+      "name": "BOT",
+      "appearances": 3,
+      "bestRank": 31,
+      "bestRankDate": "2026-12-22",
+      "medianRank": 40,
+      "medianRankLast30": 40,
+      "bestRankLast30": 31,
+      "bestRankLast30Date": "2026-12-22"
     },
     {
       "steamId": 76561198213096291,
@@ -214522,6 +214533,17 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
+    },
+    {
+      "steamId": 76561198101853022,
+      "name": "Peace and Tranquility",
+      "appearances": 3,
+      "bestRank": 44,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 52,
+      "medianRankLast30": 52,
+      "bestRankLast30": 44,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198100136552,
@@ -272967,6 +272989,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198132296738,
+      "name": "Spac3man",
+      "appearances": 2,
+      "bestRank": 18,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 33,
+      "medianRankLast30": 18,
+      "bestRankLast30": 18,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561197970362563,
       "name": "Zippofists",
       "appearances": 2,
@@ -274590,9 +274623,9 @@
       "bestRank": 22,
       "bestRankDate": "2026-12-01",
       "medianRank": 54,
-      "medianRankLast30": 22,
-      "bestRankLast30": 22,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198040340816,
@@ -277642,6 +277675,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198067385665,
+      "name": "Qbi Wan",
+      "appearances": 2,
+      "bestRank": 27,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 107,
+      "medianRankLast30": 27,
+      "bestRankLast30": 27,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561198081681164,
       "name": "e-terminator",
       "appearances": 2,
@@ -277758,9 +277802,9 @@
       "bestRank": 27,
       "bestRankDate": "2026-12-01",
       "medianRank": 59,
-      "medianRankLast30": 27,
-      "bestRankLast30": 27,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198129823730,
@@ -279496,7 +279540,7 @@
       "bestRank": 29,
       "bestRankDate": "2026-12-13",
       "medianRank": 35,
-      "medianRankLast30": 35,
+      "medianRankLast30": 29,
       "bestRankLast30": 29,
       "bestRankLast30Date": "2026-12-13"
     },
@@ -281303,17 +281347,6 @@
       "medianRankLast30": null,
       "bestRankLast30": null,
       "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198020127979,
-      "name": "BOT",
-      "appearances": 2,
-      "bestRank": 31,
-      "bestRankDate": "2026-12-22",
-      "medianRank": 40,
-      "medianRankLast30": 40,
-      "bestRankLast30": 31,
-      "bestRankLast30Date": "2026-12-22"
     },
     {
       "steamId": 76561198157918811,
@@ -297178,6 +297211,17 @@
       "bestRankLast30Date": null
     },
     {
+      "steamId": 76561198111830128,
+      "name": "swiftblade13",
+      "appearances": 2,
+      "bestRank": 45,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 74,
+      "medianRankLast30": 45,
+      "bestRankLast30": 45,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561197972301422,
       "name": "Humanity81",
       "appearances": 2,
@@ -300377,6 +300421,17 @@
       "medianRankLast30": 55,
       "bestRankLast30": 47,
       "bestRankLast30Date": "2026-12-23"
+    },
+    {
+      "steamId": 76561198144487899,
+      "name": "F3lps",
+      "appearances": 2,
+      "bestRank": 47,
+      "bestRankDate": "2026-12-30",
+      "medianRank": 53,
+      "medianRankLast30": 53,
+      "bestRankLast30": 47,
+      "bestRankLast30Date": "2026-12-30"
     },
     {
       "steamId": 76561198157383509,
@@ -308253,17 +308308,6 @@
       "medianRankLast30": 61,
       "bestRankLast30": 52,
       "bestRankLast30Date": "2026-12-18"
-    },
-    {
-      "steamId": 76561198101853022,
-      "name": "Peace and Tranquility",
-      "appearances": 2,
-      "bestRank": 52,
-      "bestRankDate": "2026-12-30",
-      "medianRank": 53,
-      "medianRankLast30": 53,
-      "bestRankLast30": 52,
-      "bestRankLast30Date": "2026-12-30"
     },
     {
       "steamId": 76561198063406010,
@@ -442279,17 +442323,6 @@
       "bestRankLast30Date": null
     },
     {
-      "steamId": 76561198132296738,
-      "name": "Spac3man",
-      "appearances": 1,
-      "bestRank": 33,
-      "bestRankDate": "2024-12-19",
-      "medianRank": 33,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
       "steamId": 76561198028024441,
       "name": "David",
       "appearances": 1,
@@ -456568,6 +456601,17 @@
       "bestRankLast30Date": "2026-12-30"
     },
     {
+      "steamId": 76561197972734225,
+      "name": "thacruman72",
+      "appearances": 1,
+      "bestRank": 43,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 43,
+      "medianRankLast30": 43,
+      "bestRankLast30": 43,
+      "bestRankLast30Date": "2026-12-31"
+    },
+    {
       "steamId": 76561197963193565,
       "name": "Macduff",
       "appearances": 1,
@@ -462580,9 +462624,9 @@
       "bestRank": 46,
       "bestRankDate": "2026-12-01",
       "medianRank": 46,
-      "medianRankLast30": 46,
-      "bestRankLast30": 46,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198079769862,
@@ -464862,17 +464906,6 @@
       "bestRankLast30Date": "2026-12-18"
     },
     {
-      "steamId": 76561198144487899,
-      "name": "F3lps",
-      "appearances": 1,
-      "bestRank": 47,
-      "bestRankDate": "2026-12-30",
-      "medianRank": 47,
-      "medianRankLast30": 47,
-      "bestRankLast30": 47,
-      "bestRankLast30Date": "2026-12-30"
-    },
-    {
       "steamId": 76561197973169168,
       "name": "Paulus",
       "appearances": 1,
@@ -467024,9 +467057,9 @@
       "bestRank": 48,
       "bestRankDate": "2026-12-01",
       "medianRank": 48,
-      "medianRankLast30": 48,
-      "bestRankLast30": 48,
-      "bestRankLast30Date": "2026-12-01"
+      "medianRankLast30": null,
+      "bestRankLast30": null,
+      "bestRankLast30Date": null
     },
     {
       "steamId": 76561198027451045,
@@ -469326,6 +469359,17 @@
       "medianRankLast30": 49,
       "bestRankLast30": 49,
       "bestRankLast30Date": "2026-12-25"
+    },
+    {
+      "steamId": 76561197993695072,
+      "name": "Acerbjorn",
+      "appearances": 1,
+      "bestRank": 49,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 49,
+      "medianRankLast30": 49,
+      "bestRankLast30": 49,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198025766671,
@@ -471702,6 +471746,17 @@
       "medianRankLast30": 50,
       "bestRankLast30": 50,
       "bestRankLast30Date": "2026-12-30"
+    },
+    {
+      "steamId": 76561198059453225,
+      "name": "Stoht",
+      "appearances": 1,
+      "bestRank": 50,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 50,
+      "medianRankLast30": 50,
+      "bestRankLast30": 50,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198063512035,
@@ -476410,6 +476465,17 @@
       "medianRankLast30": 52,
       "bestRankLast30": 52,
       "bestRankLast30Date": "2026-12-27"
+    },
+    {
+      "steamId": 76561198063983899,
+      "name": "lil_irish",
+      "appearances": 1,
+      "bestRank": 52,
+      "bestRankDate": "2026-12-31",
+      "medianRank": 52,
+      "medianRankLast30": 52,
+      "bestRankLast30": 52,
+      "bestRankLast30Date": "2026-12-31"
     },
     {
       "steamId": 76561198096999094,
@@ -543847,17 +543913,6 @@
       "appearances": 1,
       "bestRank": 74,
       "bestRankDate": "2026-08-12",
-      "medianRank": 74,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198111830128,
-      "name": "swiftblade13",
-      "appearances": 1,
-      "bestRank": 74,
-      "bestRankDate": "2026-08-13",
       "medianRank": 74,
       "medianRankLast30": null,
       "bestRankLast30": null,
@@ -639137,17 +639192,6 @@
     {
       "steamId": 76561198133199627,
       "name": "cool harold",
-      "appearances": 1,
-      "bestRank": 107,
-      "bestRankDate": "2022-07-09",
-      "medianRank": 107,
-      "medianRankLast30": null,
-      "bestRankLast30": null,
-      "bestRankLast30Date": null
-    },
-    {
-      "steamId": 76561198067385665,
-      "name": "Qbi Wan",
       "appearances": 1,
       "bestRank": 107,
       "bestRankDate": "2022-07-09",
